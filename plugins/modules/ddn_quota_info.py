@@ -30,18 +30,23 @@ options:
     password:
         description: Authentication password.
         type: str
-        no_log: true
     api_key:
         description: API key for authentication.
         type: str
-        no_log: true
     validate_certs:
         description: Whether to validate SSL certificates.
         type: bool
         default: true
-
     filesystem:
-        description: The filesystem.
+        description: The filesystem name.
+        type: str
+        required: true
+    quota_type:
+        description: Type of quota (user or group).
+        type: str
+        choices: [user, group]
+    name:
+        description: Name of the user or group to filter by.
         type: str
     limit:
         description:

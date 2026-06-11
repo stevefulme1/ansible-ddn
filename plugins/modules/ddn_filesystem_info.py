@@ -31,16 +31,16 @@ options:
     password:
         description: Authentication password.
         type: str
-        no_log: true
     api_key:
         description: API key for authentication.
         type: str
-        no_log: true
     validate_certs:
         description: Whether to validate SSL certificates.
         type: bool
         default: true
-
+    name:
+        description: Name of the filesystem to filter by.
+        type: str
     filesystem_id:
         description: The filesystem id.
         type: str

@@ -25,6 +25,25 @@ options:
         type: str
         default: present
         choices: [present, absent]
+    filesystem:
+        description: Name of the filesystem.
+        type: str
+        required: true
+    quota_type:
+        description: Type of quota (user or group).
+        type: str
+        default: user
+        choices: [user, group]
+    name:
+        description: Name of the user or group.
+        type: str
+        required: true
+    soft_limit:
+        description: Soft limit for the quota.
+        type: str
+    hard_limit:
+        description: Hard limit for the quota.
+        type: str
     host:
         description: API host address.
         type: str
@@ -35,11 +54,9 @@ options:
     password:
         description: Authentication password.
         type: str
-        no_log: true
     api_key:
         description: API key for authentication.
         type: str
-        no_log: true
     validate_certs:
         description: Whether to validate SSL certificates.
         type: bool

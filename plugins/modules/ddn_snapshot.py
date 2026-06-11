@@ -13,10 +13,30 @@ __metaclass__ = type
 DOCUMENTATION = r"""
 ---
 module: ddn_snapshot
-short_description: snapshot_DESC
+short_description: Manage DDN filesystem snapshots
+description:
+    - Manage snapshots of DDN filesystems.
 version_added: "1.0.0"
 author:
     - Steve Fulmer (@stevefulme1)
+options:
+    host:
+        description: API host address.
+        type: str
+        required: true
+    username:
+        description: Authentication username.
+        type: str
+    password:
+        description: Authentication password.
+        type: str
+    api_key:
+        description: API key for authentication.
+        type: str
+    validate_certs:
+        description: Whether to validate SSL certificates.
+        type: bool
+        default: true
 """
 
 EXAMPLES = r"""

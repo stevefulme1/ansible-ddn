@@ -26,6 +26,12 @@ options:
         type: str
         default: present
         choices: [present, absent]
+    cluster_id:
+        description: Unique identifier of the cluster.
+        type: str
+    name:
+        description: Name of the cluster.
+        type: str
     host:
         description: API host address.
         type: str
@@ -36,11 +42,9 @@ options:
     password:
         description: Authentication password.
         type: str
-        no_log: true
     api_key:
         description: API key for authentication.
         type: str
-        no_log: true
     validate_certs:
         description: Whether to validate SSL certificates.
         type: bool

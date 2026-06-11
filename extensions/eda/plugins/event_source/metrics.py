@@ -18,7 +18,7 @@ async def main(queue, args):
     username = args.get("username")
     password = args.get("password")
     interval = args.get("interval", 60)
-    
+
     while True:
         try:
             async with aiohttp.ClientSession() as session:
@@ -28,7 +28,7 @@ async def main(queue, args):
                     await queue.put({"metrics": metrics})
         except Exception as e:
             await queue.put({"error": str(e)})
-        
+
         await asyncio.sleep(interval)
 
 

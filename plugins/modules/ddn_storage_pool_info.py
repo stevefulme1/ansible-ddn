@@ -31,18 +31,18 @@ options:
     password:
         description: Authentication password.
         type: str
-        no_log: true
     api_key:
         description: API key for authentication.
         type: str
-        no_log: true
     validate_certs:
         description: Whether to validate SSL certificates.
         type: bool
         default: true
-
     pool_id:
         description: The pool id.
+        type: str
+    name:
+        description: Name of the storage pool to filter by.
         type: str
     limit:
         description:
